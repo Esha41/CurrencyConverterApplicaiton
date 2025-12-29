@@ -1,0 +1,290 @@
+[2025-12-29 20:25:05 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:25:05 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:25:05 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:25:05 INF] Hosting environment: Development
+[2025-12-29 20:25:05 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:25:05 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 273.5245ms
+[2025-12-29 20:25:05 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:25:05 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:25:05 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 7.5244ms
+[2025-12-29 20:25:05 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 72.5865ms
+[2025-12-29 20:25:05 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:25:06 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 155.5822ms
+[2025-12-29 20:25:15 INF] Request starting HTTP/2 POST https://localhost:44314/Auth - application/json 51
+[2025-12-29 20:25:15 INF] Executing endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:25:15 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CurrencyConverterApp.Models.LoginModel) on controller CurrencyConverterApp.Controllers.AuthController (CurrencyConverterApp).
+[2025-12-29 20:25:15 INF] Executing OkObjectResult, writing value of type 'System.String'.
+[2025-12-29 20:25:15 INF] Executed action CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp) in 144.7916ms
+[2025-12-29 20:25:15 INF] Executed endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:25:15 INF] Request completed | CorrelationId: 7a02b690-7a89-4216-90b0-6a5a1179ea8b | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /Auth | ResponseCode: 200 | ResponseTimeMs: 357
+[2025-12-29 20:25:15 INF] Request finished HTTP/2 POST https://localhost:44314/Auth - 200 null text/plain; charset=utf-8 386.0876ms
+[2025-12-29 20:25:28 INF] Request starting HTTP/2 GET https://localhost:44314/api/CurrencyConverter/latestExchangeRates?baseCurrency=usd - null null
+[2025-12-29 20:25:28 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:25:28 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:25:32 INF] Calling Frankfurter API | CorrelationId: 73730a15-42be-4cef-b370-38d37b3efa5f | URL: latest?base=USD
+[2025-12-29 20:25:32 INF] Start processing HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:25:32 INF] Sending HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:25:33 INF] Received HTTP response headers after 655.8638ms - 200
+[2025-12-29 20:25:33 INF] End processing HTTP request after 679.6047ms - 200
+[2025-12-29 20:25:33 INF] Frankfurter API response | CorrelationId: 73730a15-42be-4cef-b370-38d37b3efa5f | StatusCode: "OK"
+[2025-12-29 20:25:33 INF] Executing OkObjectResult, writing value of type 'CurrencyConverterApp.Models.ExchangeRateResponse'.
+[2025-12-29 20:25:33 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 4609.1217ms
+[2025-12-29 20:25:33 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:25:33 INF] Request completed | CorrelationId: 73730a15-42be-4cef-b370-38d37b3efa5f | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/CurrencyConverter/latestExchangeRates | ResponseCode: 200 | ResponseTimeMs: 4762
+[2025-12-29 20:25:33 INF] Request finished HTTP/2 GET https://localhost:44314/api/CurrencyConverter/latestExchangeRates?baseCurrency=usd - 200 null application/json; charset=utf-8 4766.4257ms
+[2025-12-29 20:36:34 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:36:35 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:36:35 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:36:35 INF] Hosting environment: Development
+[2025-12-29 20:36:35 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:36:36 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:36:36 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:36:36 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 815.8236ms
+[2025-12-29 20:36:36 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 5.1162ms
+[2025-12-29 20:36:36 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 82.1895ms
+[2025-12-29 20:36:36 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:36:36 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 245.9699ms
+[2025-12-29 20:37:34 INF] Request starting HTTP/2 POST https://localhost:44314/api/v1.0/Auth - application/json 51
+[2025-12-29 20:37:34 INF] Executing endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:37:34 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CurrencyConverterApp.Models.LoginModel) on controller CurrencyConverterApp.Controllers.AuthController (CurrencyConverterApp).
+[2025-12-29 20:37:34 INF] Executing OkObjectResult, writing value of type 'System.String'.
+[2025-12-29 20:37:34 INF] Executed action CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp) in 142.733ms
+[2025-12-29 20:37:34 INF] Executed endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:37:34 INF] Request completed | CorrelationId: 88716961-dd0e-4c05-a153-c202b58f44e8 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /api/v1.0/Auth | ResponseCode: 200 | ResponseTimeMs: 357
+[2025-12-29 20:37:34 INF] Request finished HTTP/2 POST https://localhost:44314/api/v1.0/Auth - 200 null text/plain; charset=utf-8 442.9904ms
+[2025-12-29 20:37:39 INF] Request starting HTTP/2 POST https://localhost:44314/api/v2.0/Auth - application/json 51
+[2025-12-29 20:37:39 INF] Multiple candidate actions were found, but none matched the requested service API version '2.0'. Candidate actions: CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)
+[2025-12-29 20:37:39 INF] Executing endpoint 'Microsoft.AspNetCore.Http.Endpoint'
+[2025-12-29 20:37:39 INF] Executing ObjectResult, writing value of type '<>f__AnonymousType0`1[[<>f__AnonymousType1`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Microsoft.AspNetCore.Mvc.Versioning, Version=5.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]], Microsoft.AspNetCore.Mvc.Versioning, Version=5.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]'.
+[2025-12-29 20:37:39 INF] Executed endpoint 'Microsoft.AspNetCore.Http.Endpoint'
+[2025-12-29 20:37:39 INF] Request completed | CorrelationId: b7483f3c-122c-426e-bf4b-b54fa6b72b88 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /api/v2.0/Auth | ResponseCode: 400 | ResponseTimeMs: 30
+[2025-12-29 20:37:39 INF] Request finished HTTP/2 POST https://localhost:44314/api/v2.0/Auth - 400 null application/json; charset=utf-8 45.9735ms
+[2025-12-29 20:38:24 INF] Request starting HTTP/2 POST https://localhost:44314/api/v1.0/Auth - application/json 51
+[2025-12-29 20:38:24 INF] Executing endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:38:24 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CurrencyConverterApp.Models.LoginModel) on controller CurrencyConverterApp.Controllers.AuthController (CurrencyConverterApp).
+[2025-12-29 20:38:24 INF] Executing OkObjectResult, writing value of type 'System.String'.
+[2025-12-29 20:38:24 INF] Executed action CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp) in 18.3364ms
+[2025-12-29 20:38:24 INF] Executed endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:38:24 INF] Request completed | CorrelationId: c7f26797-2c24-4ac8-97c9-d43875bf87ec | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /api/v1.0/Auth | ResponseCode: 200 | ResponseTimeMs: 37
+[2025-12-29 20:38:24 INF] Request finished HTTP/2 POST https://localhost:44314/api/v1.0/Auth - 200 null text/plain; charset=utf-8 40.776ms
+[2025-12-29 20:39:50 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:39:50 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:39:50 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:39:50 INF] Hosting environment: Development
+[2025-12-29 20:39:50 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:39:51 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:39:51 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:39:51 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 591.1336ms
+[2025-12-29 20:39:51 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 6.0668ms
+[2025-12-29 20:39:51 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.4024ms
+[2025-12-29 20:39:51 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:39:51 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.7738ms
+[2025-12-29 20:40:06 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:40:07 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:40:07 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:40:07 INF] Hosting environment: Development
+[2025-12-29 20:40:07 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:40:07 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:40:07 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 648.9009ms
+[2025-12-29 20:40:07 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:40:07 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 31.4832ms
+[2025-12-29 20:40:08 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 179.7489ms
+[2025-12-29 20:40:08 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:40:08 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 55.8047ms
+[2025-12-29 20:43:03 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:43:04 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:43:04 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:43:04 INF] Hosting environment: Development
+[2025-12-29 20:43:04 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:43:05 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 570.932ms
+[2025-12-29 20:43:05 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:43:05 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:43:05 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 3.7456ms
+[2025-12-29 20:43:05 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.2591ms
+[2025-12-29 20:43:05 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:43:05 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 254.6322ms
+[2025-12-29 20:43:16 INF] Request starting HTTP/2 POST https://localhost:44314/api/v1/Auth - application/json 51
+[2025-12-29 20:43:16 INF] Executing endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:43:16 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CurrencyConverterApp.Models.LoginModel) on controller CurrencyConverterApp.Controllers.AuthController (CurrencyConverterApp).
+[2025-12-29 20:43:16 INF] Executing OkObjectResult, writing value of type 'System.String'.
+[2025-12-29 20:43:16 INF] Executed action CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp) in 137.287ms
+[2025-12-29 20:43:16 INF] Executed endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:43:16 INF] Request completed | CorrelationId: 97fa65fb-a810-4a2b-afce-fe869cc676c0 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /api/v1/Auth | ResponseCode: 200 | ResponseTimeMs: 395
+[2025-12-29 20:43:16 INF] Request finished HTTP/2 POST https://localhost:44314/api/v1/Auth - 200 null text/plain; charset=utf-8 453.5833ms
+[2025-12-29 20:43:31 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - null null
+[2025-12-29 20:43:31 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:43:31 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:43:31 INF] Calling Frankfurter API | CorrelationId: c620fde0-d0f6-4bfc-85e8-1b8e37062c3a | URL: latest?base=USD
+[2025-12-29 20:43:31 INF] Start processing HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:43:31 INF] Sending HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:43:32 INF] Received HTTP response headers after 1025.5155ms - 200
+[2025-12-29 20:43:32 INF] End processing HTTP request after 1062.7747ms - 200
+[2025-12-29 20:43:32 INF] Frankfurter API response | CorrelationId: c620fde0-d0f6-4bfc-85e8-1b8e37062c3a | StatusCode: "OK"
+[2025-12-29 20:43:32 INF] Executing OkObjectResult, writing value of type 'CurrencyConverterApp.Models.ExchangeRateResponse'.
+[2025-12-29 20:43:32 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 1248.0237ms
+[2025-12-29 20:43:32 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:43:32 INF] Request completed | CorrelationId: c620fde0-d0f6-4bfc-85e8-1b8e37062c3a | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 200 | ResponseTimeMs: 1394
+[2025-12-29 20:43:32 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - 200 null application/json; charset=utf-8 1401.0831ms
+[2025-12-29 20:44:12 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:44:12 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:44:12 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:44:12 INF] Hosting environment: Development
+[2025-12-29 20:44:12 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:44:12 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 214.5389ms
+[2025-12-29 20:44:12 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:44:12 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:44:12 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 7.7784ms
+[2025-12-29 20:44:12 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.51ms
+[2025-12-29 20:44:12 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:44:13 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 178.6469ms
+[2025-12-29 20:44:26 INF] Request starting HTTP/2 POST https://localhost:44314/Auth - application/json 51
+[2025-12-29 20:44:26 INF] Executing endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:44:26 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CurrencyConverterApp.Models.LoginModel) on controller CurrencyConverterApp.Controllers.AuthController (CurrencyConverterApp).
+[2025-12-29 20:44:26 INF] Executing OkObjectResult, writing value of type 'System.String'.
+[2025-12-29 20:44:26 INF] Executed action CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp) in 96.7858ms
+[2025-12-29 20:44:26 INF] Executed endpoint 'CurrencyConverterApp.Controllers.AuthController.Login (CurrencyConverterApp)'
+[2025-12-29 20:44:26 INF] Request completed | CorrelationId: c4348436-8c79-4bd1-8b7b-05e3f1833171 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: POST | TargetEndpoint: /Auth | ResponseCode: 200 | ResponseTimeMs: 240
+[2025-12-29 20:44:26 INF] Request finished HTTP/2 POST https://localhost:44314/Auth - 200 null text/plain; charset=utf-8 275.3433ms
+[2025-12-29 20:44:40 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - null null
+[2025-12-29 20:44:40 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:44:40 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:44:40 INF] Calling Frankfurter API | CorrelationId: 4e64dba9-065a-430c-b1c4-db79e9081fec | URL: latest?base=USD
+[2025-12-29 20:44:40 INF] Start processing HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:44:40 INF] Sending HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:44:40 INF] Received HTTP response headers after 249.9232ms - 200
+[2025-12-29 20:44:41 INF] End processing HTTP request after 299.7239ms - 200
+[2025-12-29 20:44:41 INF] Frankfurter API response | CorrelationId: 4e64dba9-065a-430c-b1c4-db79e9081fec | StatusCode: "OK"
+[2025-12-29 20:44:41 INF] Executing OkObjectResult, writing value of type 'CurrencyConverterApp.Models.ExchangeRateResponse'.
+[2025-12-29 20:44:41 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 437.5673ms
+[2025-12-29 20:44:41 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:44:41 INF] Request completed | CorrelationId: 4e64dba9-065a-430c-b1c4-db79e9081fec | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 200 | ResponseTimeMs: 588
+[2025-12-29 20:44:41 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - 200 null application/json; charset=utf-8 595.0476ms
+[2025-12-29 20:45:52 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:45:52 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:45:53 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:45:53 INF] Hosting environment: Development
+[2025-12-29 20:45:53 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:45:53 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 564.9906ms
+[2025-12-29 20:45:53 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:45:53 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:45:53 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 10.6711ms
+[2025-12-29 20:45:53 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.7488ms
+[2025-12-29 20:45:53 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:45:53 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 230.3771ms
+[2025-12-29 20:46:02 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - null null
+[2025-12-29 20:46:02 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+[2025-12-29 20:46:02 INF] AuthenticationScheme: Bearer was challenged.
+[2025-12-29 20:46:02 INF] Request completed | CorrelationId: d2fd7559-3ee2-421a-aac4-ff0164015a36 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 401 | ResponseTimeMs: 183
+[2025-12-29 20:46:02 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - 401 null null 219.8012ms
+[2025-12-29 20:46:15 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - null null
+[2025-12-29 20:46:15 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:46:15 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:46:15 INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+[2025-12-29 20:46:16 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 88.401ms
+[2025-12-29 20:46:16 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:46:16 INF] Request completed | CorrelationId: 92ff276c-d36b-4ed7-bd98-bc69fe00f3eb | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 400 | ResponseTimeMs: 317
+[2025-12-29 20:46:16 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - 400 null application/problem+json; charset=utf-8 321.6239ms
+[2025-12-29 20:47:31 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 20:47:31 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 20:47:31 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 20:47:31 INF] Hosting environment: Development
+[2025-12-29 20:47:31 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 20:47:32 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 20:47:32 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 20:47:32 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 596.7466ms
+[2025-12-29 20:47:32 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 19.382ms
+[2025-12-29 20:47:32 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 86.9397ms
+[2025-12-29 20:47:32 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 20:47:32 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 190.7312ms
+[2025-12-29 20:47:45 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - null null
+[2025-12-29 20:47:45 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:47:45 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:47:45 INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+[2025-12-29 20:47:45 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 98.0707ms
+[2025-12-29 20:47:45 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:47:45 INF] Request completed | CorrelationId: 674362a3-0dd1-4ef6-8cb5-bcaf638add79 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 400 | ResponseTimeMs: 434
+[2025-12-29 20:47:45 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates - 400 null application/problem+json; charset=utf-8 465.4367ms
+[2025-12-29 20:47:58 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - null null
+[2025-12-29 20:47:58 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:47:58 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:47:58 INF] Calling Frankfurter API | CorrelationId: e25de305-c395-4ca2-a8bd-5abf191cdb56 | URL: latest?base=USD
+[2025-12-29 20:47:58 INF] Start processing HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:47:58 INF] Sending HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 20:47:59 INF] Received HTTP response headers after 181.5649ms - 200
+[2025-12-29 20:47:59 INF] End processing HTTP request after 215.0602ms - 200
+[2025-12-29 20:47:59 INF] Frankfurter API response | CorrelationId: e25de305-c395-4ca2-a8bd-5abf191cdb56 | StatusCode: "OK"
+[2025-12-29 20:47:59 INF] Executing OkObjectResult, writing value of type 'CurrencyConverterApp.Models.ExchangeRateResponse'.
+[2025-12-29 20:47:59 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 377.9018ms
+[2025-12-29 20:47:59 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 20:47:59 INF] Request completed | CorrelationId: e25de305-c395-4ca2-a8bd-5abf191cdb56 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 200 | ResponseTimeMs: 387
+[2025-12-29 20:47:59 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - 200 null application/json; charset=utf-8 395.1889ms
+[2025-12-29 20:48:10 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/currencyConversion?provider=Frankfurter - null null
+[2025-12-29 20:48:10 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.ConvertCurrency (CurrencyConverterApp)'
+[2025-12-29 20:48:10 INF] Route matched with {action = "ConvertCurrency", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ConvertCurrency(System.String, System.String, System.Decimal, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 20:48:10 INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+[2025-12-29 20:48:10 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.ConvertCurrency (CurrencyConverterApp) in 4.9603ms
+[2025-12-29 20:48:10 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.ConvertCurrency (CurrencyConverterApp)'
+[2025-12-29 20:48:10 INF] Request completed | CorrelationId: 599e42b2-ac91-4b42-b517-746331519ff2 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/currencyConversion | ResponseCode: 400 | ResponseTimeMs: 22
+[2025-12-29 20:48:10 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/currencyConversion?provider=Frankfurter - 400 null application/problem+json; charset=utf-8 23.8365ms
+[2025-12-29 21:01:36 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 21:01:36 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 21:01:36 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 21:01:36 INF] Hosting environment: Development
+[2025-12-29 21:01:36 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 21:01:37 INF] Request completed | CorrelationId: 37f85ab2-8624-41e6-b6a1-336201e591f1 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /swagger/index.html | ResponseCode: 404 | ResponseTimeMs: 186
+[2025-12-29 21:01:37 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 404 null null 595.8294ms
+[2025-12-29 21:01:37 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44314/swagger/index.html, Response status code: 404
+[2025-12-29 21:01:55 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 21:01:55 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 21:01:55 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 21:01:55 INF] Hosting environment: Development
+[2025-12-29 21:01:55 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 21:01:56 INF] Request completed | CorrelationId: 56f93917-5c17-47d6-99d1-305df23479b3 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /swagger/index.html | ResponseCode: 404 | ResponseTimeMs: 168
+[2025-12-29 21:01:56 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 404 null null 565.2206ms
+[2025-12-29 21:01:56 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44314/swagger/index.html, Response status code: 404
+[2025-12-29 21:02:14 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 21:02:15 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 21:02:15 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 21:02:15 INF] Hosting environment: Development
+[2025-12-29 21:02:15 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 21:02:16 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 21:02:16 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 21:02:16 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 547.8205ms
+[2025-12-29 21:02:16 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 9.1679ms
+[2025-12-29 21:02:16 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.7167ms
+[2025-12-29 21:02:16 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 21:02:16 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 253.2097ms
+[2025-12-29 21:03:26 INF] User profile is available. Using 'C:\Users\esham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2025-12-29 21:03:27 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/index.html - null null
+[2025-12-29 21:03:27 INF] Application started. Press Ctrl+C to shut down.
+[2025-12-29 21:03:27 INF] Hosting environment: Development
+[2025-12-29 21:03:27 INF] Content root path: D:\Test projects\CurrencyConverterApplication\CurrencyConverterApp\CurrencyConverterApp
+[2025-12-29 21:03:27 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/index.html - 200 null text/html;charset=utf-8 508.5649ms
+[2025-12-29 21:03:27 INF] Request starting HTTP/2 GET https://localhost:44314/_vs/browserLink - null null
+[2025-12-29 21:03:27 INF] Request starting HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - null null
+[2025-12-29 21:03:27 INF] Request finished HTTP/2 GET https://localhost:44314/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 7.5478ms
+[2025-12-29 21:03:27 INF] Request finished HTTP/2 GET https://localhost:44314/_vs/browserLink - 200 null text/javascript; charset=UTF-8 118.0227ms
+[2025-12-29 21:03:27 INF] Request starting HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - null null
+[2025-12-29 21:03:28 INF] Request finished HTTP/2 GET https://localhost:44314/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 250.6628ms
+[2025-12-29 21:03:47 INF] Request starting HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - null null
+[2025-12-29 21:03:47 INF] Executing endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 21:03:47 INF] Route matched with {action = "GetLatestExchangeRates", controller = "CurrencyConverter"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLatestExchangeRates(System.String, CurrencyConverterApp.Enums.ExchangeRateProviders) on controller CurrencyConverterApp.Controllers.CurrencyConverterController (CurrencyConverterApp).
+[2025-12-29 21:03:48 INF] Calling Frankfurter API | CorrelationId: 617d62ca-a322-4a81-9741-3615b7deca14 | URL: latest?base=USD
+[2025-12-29 21:03:48 INF] Start processing HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 21:03:48 INF] Sending HTTP request GET https://api.frankfurter.app/latest?base=USD
+[2025-12-29 21:03:49 INF] Received HTTP response headers after 1204.0315ms - 200
+[2025-12-29 21:03:49 INF] End processing HTTP request after 1233.2101ms - 200
+[2025-12-29 21:03:49 INF] Frankfurter API response | CorrelationId: 617d62ca-a322-4a81-9741-3615b7deca14 | StatusCode: "OK"
+[2025-12-29 21:03:49 INF] Executing OkObjectResult, writing value of type 'CurrencyConverterApp.Models.ExchangeRateResponse'.
+[2025-12-29 21:03:49 INF] Executed action CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp) in 1415.6432ms
+[2025-12-29 21:03:49 INF] Executed endpoint 'CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)'
+[2025-12-29 21:03:49 INF] Request completed | CorrelationId: 617d62ca-a322-4a81-9741-3615b7deca14 | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v1/CurrencyConverter/latestExchangeRates | ResponseCode: 200 | ResponseTimeMs: 1831
+[2025-12-29 21:03:49 INF] Request finished HTTP/2 GET https://localhost:44314/api/v1/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - 200 null application/json; charset=utf-8 1865.6373ms
+[2025-12-29 21:04:00 INF] Request starting HTTP/2 GET https://localhost:44314/api/v2/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - null null
+[2025-12-29 21:04:00 INF] Multiple candidate actions were found, but none matched the requested service API version '2'. Candidate actions: CurrencyConverterApp.Controllers.CurrencyConverterController.GetLatestExchangeRates (CurrencyConverterApp)
+[2025-12-29 21:04:00 INF] Executing endpoint 'Microsoft.AspNetCore.Http.Endpoint'
+[2025-12-29 21:04:00 INF] Executing ObjectResult, writing value of type '<>f__AnonymousType0`1[[<>f__AnonymousType1`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Microsoft.AspNetCore.Mvc.Versioning, Version=5.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]], Microsoft.AspNetCore.Mvc.Versioning, Version=5.1.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]'.
+[2025-12-29 21:04:00 INF] Executed endpoint 'Microsoft.AspNetCore.Http.Endpoint'
+[2025-12-29 21:04:00 INF] Request completed | CorrelationId: fed636fb-ec7f-41b9-a114-94c8e732762f | ClientIP: ::1 | ClientId: Anonymous | HTTPMethod: GET | TargetEndpoint: /api/v2/CurrencyConverter/latestExchangeRates | ResponseCode: 400 | ResponseTimeMs: 21
+[2025-12-29 21:04:00 INF] Request finished HTTP/2 GET https://localhost:44314/api/v2/CurrencyConverter/latestExchangeRates?baseCurrency=usd&provider=Frankfurter - 400 null application/json; charset=utf-8 44.8603ms
